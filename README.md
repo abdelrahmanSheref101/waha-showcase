@@ -11,6 +11,19 @@ the dashboard — orders, menu, delivery zones, rewards, staff. Drivers run
 deliveries from their phones: tickets arrive with push, position streams in,
 and staff watch every delivery move on a live map.
 
+<table>
+  <tr>
+    <td><img src="screenshots/shot-01-browse.png" width="170" alt="Customer app — Arabic menu"></td>
+    <td><img src="screenshots/shot-06-board.png" width="380" alt="Staff dashboard — orders board"></td>
+    <td><img src="screenshots/shot-09-ticket.png" width="170" alt="Driver app — ticket with push notification"></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="demos/scenario-01-customer-order.md">Customer order</a></td>
+    <td align="center"><a href="demos/scenario-02-staff-branch.md">Staff running a branch</a></td>
+    <td align="center"><a href="demos/scenario-03-driver-run.md">Driver's run</a></td>
+  </tr>
+</table>
+
 ## Live
 
 Live walkthrough on request (screen-share). The screenshots and screencasts
